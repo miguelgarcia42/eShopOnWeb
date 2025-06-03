@@ -9,7 +9,7 @@ env:
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: bad74a9a-224e-4add-b113-97ac0a3bb26b
-  WEBAPP-NAME: webapp-DEMO
+  WEBAPP-NAME: webapp-training01-demo
 
 
 jobs:
